@@ -450,6 +450,7 @@ img {
   height: 50px;
   background: linear-gradient(to bottom, var(--text-muted), transparent);
   animation: scrollPulse 1.8s ease-in-out infinite;
+  -webkit-animation: scrollPulse 1.8s ease-in-out infinite;
 }
 
 @keyframes scrollPulse {
